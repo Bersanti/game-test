@@ -1,0 +1,163 @@
+{
+  "stats": {
+    "move_speed": 140,
+    "attack_speed": 1.0,
+    "attack_damage": 10,
+    "crit_chance": 0.05,
+    "crit_multiplier": 1.5,
+    "max_hp": 100
+  },
+  "skills": [
+    {
+      "id": "attack_speed",
+      "name": "Attack Speed",
+      "max_level": 60,
+      "xp_curve": { "B": 20, "A": 8, "Q": 2 },
+      "optimizers": [
+        {
+          "id": "light_grip",
+          "name": "Light Grip",
+          "desc": "Increase attack speed.",
+          "max_rank": 2,
+          "effects": [
+            {
+              "type": "STAT_MOD",
+              "stat_id": "attack_speed",
+              "op": "add_pct",
+              "rank_values": [0.05, 0.1]
+            }
+          ]
+        },
+        {
+          "id": "rhythm_blade",
+          "name": "Rhythm Blade",
+          "desc": "Increase attack speed after a hit.",
+          "max_rank": 2,
+          "effects": [
+            {
+              "type": "STAT_MOD",
+              "stat_id": "attack_speed",
+              "op": "add_pct",
+              "rank_values": [0.03, 0.06]
+            }
+          ]
+        },
+        {
+          "id": "flare_step",
+          "name": "Flare Step",
+          "desc": "Increase attack speed while moving.",
+          "max_rank": 2,
+          "effects": [
+            {
+              "type": "STAT_MOD",
+              "stat_id": "attack_speed",
+              "op": "add_pct",
+              "rank_values": [0.02, 0.04]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "attack_damage",
+      "name": "Attack Damage",
+      "max_level": 60,
+      "xp_curve": { "B": 20, "A": 8, "Q": 2 },
+      "optimizers": [
+        {
+          "id": "heavy_edge",
+          "name": "Heavy Edge",
+          "desc": "Increase attack damage.",
+          "max_rank": 2,
+          "effects": [
+            {
+              "type": "STAT_MOD",
+              "stat_id": "attack_damage",
+              "op": "add_pct",
+              "rank_values": [0.08, 0.16]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "attack_crit",
+      "name": "Attack Crit",
+      "max_level": 60,
+      "xp_curve": { "B": 20, "A": 8, "Q": 2 },
+      "optimizers": []
+    },
+    {
+      "id": "defense",
+      "name": "Defense",
+      "max_level": 60,
+      "xp_curve": { "B": 20, "A": 8, "Q": 2 },
+      "optimizers": []
+    },
+    {
+      "id": "voodoo",
+      "name": "Voodoo",
+      "max_level": 60,
+      "xp_curve": { "B": 20, "A": 8, "Q": 2 },
+      "optimizers": []
+    },
+    {
+      "id": "health",
+      "name": "Health",
+      "max_level": 60,
+      "xp_curve": { "B": 20, "A": 8, "Q": 2 },
+      "optimizers": []
+    },
+    {
+      "id": "enchanting",
+      "name": "Enchanting",
+      "max_level": 60,
+      "xp_curve": { "B": 20, "A": 8, "Q": 2 },
+      "optimizers": []
+    },
+    {
+      "id": "blacksmithing",
+      "name": "Blacksmithing",
+      "max_level": 60,
+      "xp_curve": { "B": 20, "A": 8, "Q": 2 },
+      "optimizers": []
+    },
+    {
+      "id": "cooking",
+      "name": "Cooking",
+      "max_level": 60,
+      "xp_curve": { "B": 20, "A": 8, "Q": 2 },
+      "optimizers": []
+    },
+    {
+      "id": "mining",
+      "name": "Mining",
+      "max_level": 60,
+      "xp_curve": { "B": 20, "A": 8, "Q": 2 },
+      "optimizers": []
+    },
+    {
+      "id": "movement_speed",
+      "name": "Movement Speed",
+      "max_level": 60,
+      "xp_curve": { "B": 20, "A": 8, "Q": 2 },
+      "optimizers": [
+        {
+          "id": "long_stride",
+          "name": "Long Stride",
+          "desc": "Increase movement speed.",
+          "max_rank": 2,
+          "effects": [
+            {
+              "type": "STAT_MOD",
+              "stat_id": "move_speed",
+              "op": "add_pct",
+              "rank_values": [0.05, 0.1]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "total_optimizers": []
+}
